@@ -1,4 +1,4 @@
-((*((*((*(({(({(({}))}))}))*))*))*))# O Projeto
+# O Projeto
 
  Com o proposito de facilitar e agilizar o atendimento e entrega de pedidos, o Pizzaria Express consegue entregar aos clientes o pedido de forma rápida, intuitiva e eficiente através de uma interface que os permite realizar seu pedido sem que precise ir ao local ou ate mesmo ligar. O sistema Pizzaria Express permite que o cliente se cadastre e posteriormente realize login e senha, os dados do cliente são armazenados em nosso banco de dados para que não tenha que repetir o preenchimento novamente. 
 Com uma interface intuitiva o cliente monta sua lista de compras e automaticamente é fornecido o preço total do pedido juntamente com o frete ate o local de entrega, logo apos o pedido ser concluído o cliente pode acompanhar o andamento do seu pedido pelo sistema em tempo real.
